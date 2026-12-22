@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=200&section=header&text=gabryxdev&fontSize=56&fontAlignY=34&fontColor=ffffff&animation=fadeIn&desc=Cybersecurity%20%7C%20Offensive%20%26%20Defensive%20Security&descSize=18&descAlignY=59" width="100%" alt="gabryxdev - Cybersecurity, offensive and defensive security" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=200&section=header&text=gabryxdev&fontSize=56&fontAlignY=34&fontColor=ffffff&animation=fadeIn&desc=Cybersecurity%20%7C%20Offensive%20and%20Defensive%20Security&descSize=18&descAlignY=59" width="100%" alt="gabryxdev - Cybersecurity, offensive and defensive security" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=39D353&center=true&vCenter=true&width=620&lines=Offensive+and+defensive+security;CTFs%2C+exploit+research+and+hardening;Java+%7C+C+%7C+C%2B%2B+%7C+Assembly" alt="Offensive and defensive security. CTFs, exploit research and hardening. Java, C, C++, Assembly." />
 
